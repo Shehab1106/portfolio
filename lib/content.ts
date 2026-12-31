@@ -23,7 +23,7 @@ export const profile = {
 export const about = {
   paragraphs: [
     "I'm a software engineer who works where accuracy is non-negotiable and the edge cases are the real work. As **CTO at ClearSplit**, I'm building a double-entry trust-accounting platform for short-term-rental property managers from the ground up: the ledger, multi-PMS reconciliation, tax and owner statements, and the security and multi-tenancy that fintech demands.",
-    "Before that, at **SellAbroad**, I built core pieces of an event-driven commerce platform powering checkout and payments across 150+ countries, including a multi-provider payment orchestration engine and a fault-tolerant, queue-based processing system with retries, idempotency, and database-level locking.",
+    "Before that, at **SellAbroad**, I grew from intern to **CTO** and built core pieces of an event-driven commerce platform powering checkout and payments across 150+ countries, including a multi-provider payment orchestration engine and a fault-tolerant, queue-based processing system with retries, idempotency, and database-level locking.",
     "I care about systems I understand end to end over sheer volume. The two projects here are the clearest window into how I think: not the happy path, but what keeps the numbers right when everything around them is changing.",
   ],
   stack: [
